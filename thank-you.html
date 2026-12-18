@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thank you for registering · Loop Breaker Workshop</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#060720">
+<link rel="icon" href="favicon-face-32.png" sizes="32x32" type="image/png">
+<link rel="alternate icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon-face.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2144040816160076');
+fbq('track', 'PageView');
+// conversion: counted once per payment (a refresh of this page does not count again)
+(function(){
+  const q = new URLSearchParams(location.search);
+  const id = q.get('razorpay_payment_id') || q.get('payment_id') || '';
+  const key = 'lbw_purchase_' + (id || 'x');
+  try { if (localStorage.getItem(key)) return; localStorage.setItem(key, '1'); } catch (e) {}
+  fbq('track', 'Purchase', {value: 99, currency: 'INR', content_name: 'Loop Breaker Workshop', num_items: 1}, id ? {eventID: id} : undefined);
+})();
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2144040816160076&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel -->
+<style>
+:root{--navy:#060720;--ink:#0B1F1E;--red:#D11222;--gold:#D7AC54}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:28px 18px;
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);
+  background:radial-gradient(120% 80% at 50% 0%,#14163A 0%,var(--navy) 60%)}
+.card{width:min(480px,100%);background:#fff;border-radius:26px;padding:34px 26px 30px;text-align:center;
+  box-shadow:0 30px 80px -30px rgba(0,0,0,.6)}
+.photo{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:50% 18%;
+  border:4px solid #fff;outline:3px solid var(--red);display:block;margin:0 auto 22px}
+.tick{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#11803B;
+  background:#E7F6EC;border-radius:99px;padding:7px 14px}
+h1{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:clamp(28px,7vw,36px);line-height:1.15;margin:16px 0 10px;color:var(--navy)}
+p{font-size:16.5px;line-height:1.6;margin:0 0 14px;color:#3D4050}
+.next{text-align:left;background:#F6F5FA;border-radius:16px;padding:16px 18px;margin:20px 0 22px}
+.next b{display:block;color:var(--navy);margin-bottom:6px}
+.next ul{margin:0;padding-left:20px;font-size:15.5px;line-height:1.65;color:#3D4050}
+.sign{font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:600;color:var(--navy);margin:0}
+.role{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin-top:4px}
+</style>
+</head>
+<body>
+<main class="card">
+  <picture><source srcset="assets/preethi-face.webp" type="image/webp"><img class="photo" src="assets/preethi-face.jpg" alt="Preeti Singh" width="150" height="150"></picture>
+  <span class="tick">✓ Registration confirmed</span>
+  <h1>Thank you for registering!</h1>
+  <p>Your seat for the <b>Loop Breaker Workshop</b> is confirmed. I’m so glad you decided to break your loop.</p>
+  <div class="next">
+    <b>What happens next</b>
+    <ul>
+      <li>You’ll get the Zoom link and workshop details on WhatsApp and email.</li>
+      <li>Save the date in your calendar.</li>
+      <li>Join 5 minutes early, from a quiet place, with a notebook.</li>
+    </ul>
+  </div>
+  <p class="sign">See you there,<br>Preeti Singh</p>
+  <div class="role">Life Transformation Coach &amp; Healer</div>
+</main>
+</body>
+</html>
