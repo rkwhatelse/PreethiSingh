@@ -87,13 +87,16 @@ body{color:var(--cream);font-family:var(--sans);background:#0B1F1E;overflow-x:hi
   border:1px solid rgba(255,255,255,.7);box-shadow:0 20px 60px -20px rgba(0,0,0,.55)}
 h1{font-family:var(--serif);font-weight:500;margin:0;color:#0B1F1E;
   font-size:clamp(34px,5.4vw,70px);line-height:1.06;letter-spacing:-.01em}
-h1 .l1{display:block;font-style:italic;font-weight:600;font-size:.74em;color:var(--ink);margin-bottom:.22em}
-h1 .l2{display:block}
-h1 .l3{display:block;margin-top:.14em;font-weight:600}
+h1 .l2,h1 .l3{display:block;font-family:'Noto Sans Devanagari','Nirmala UI',sans-serif;font-weight:800;letter-spacing:0;line-height:1.3}
+h1 .l2{font-size:.8em}
+h1 .l3{white-space:nowrap}
+h1 .nw{white-space:nowrap}
+.gain{max-width:720px;margin:.6em auto 0;font-family:var(--serif);font-style:italic;font-weight:600;color:var(--ink);
+  font-size:clamp(18px,2.3vw,28px);line-height:1.3;text-wrap:balance}
 
-/* ---------- BREAK: ink heats to burning red, wobbles, splits for the koi ---------- */
+/* ---------- LOOP: ink heats to burning red, wobbles, splits for the koi ---------- */
 .brk{position:relative;display:inline-block;cursor:pointer;outline:none}
-.brk-w{display:inline-block;font-weight:700;letter-spacing:.005em;font-variation-settings:"opsz" 144;color:var(--ink)}
+.brk-w{display:inline-block;font-family:var(--serif);font-weight:700;font-size:1.14em;line-height:1;letter-spacing:.005em;font-variation-settings:"opsz" 144;color:var(--ink)}
 .brk-w .bl{display:inline-block;transform-origin:50% 75%;will-change:transform,color}
 
 /* ---------- coach photo, name tag lower-left ---------- */
@@ -425,10 +428,10 @@ h1 .l3{display:block;margin-top:.14em;font-weight:600}
   <p class="eyebrow">Curated only for leaders &amp; decision makers who want to <span class="hi" lang="hi">“बदलाव”</span></p>
   <div class="headcard">
   <h1 id="h1">
-    <span class="l1">It’s not overthinking!</span>
-    <span class="l2">You are stuck in a <span style="white-space:nowrap">never-ending loop.</span></span>
-    <span class="l3">Let’s <span class="brk" id="brk" tabindex="0" title="Tap to heat it up"><span class="brk-w">BREAK</span></span> it.</span>
+    <span class="l2" lang="hi"><span class="nw">कब तक वही सोच,</span> <span class="nw">वही परेशानी?</span></span>
+    <span class="l3" lang="hi">अब <span class="brk" id="brk" lang="en" tabindex="0" title="Tap to heat it up"><span class="brk-w">Loop</span></span> तोड़िए।</span>
   </h1>
+  <p class="gain">Healing your mind is the shortest route to the wealth, health, love and success you long for.</p>
   </div>
   <div class="coachrow">
     <figure class="coach" id="coach">
@@ -719,7 +722,7 @@ h1 .l3{display:block;margin-top:.14em;font-weight:600}
   addEventListener('resize', fit); (document.fonts ? document.fonts.ready : Promise.resolve()).then(fit); fit();
 })();
 
-/* ============ BREAK: ink → burning red, wobbles, splits, the koi eat the pieces ============ */
+/* ============ LOOP: ink → burning red, wobbles, splits, the koi eat the pieces ============ */
 (function(){
   const brk = document.getElementById('brk'), word = brk.querySelector('.brk-w');
   const L = [...word.textContent].map(c => { const s = document.createElement('span'); s.className = 'bl'; s.textContent = c; return s; });
@@ -1011,7 +1014,7 @@ h1 .l3{display:block;margin-top:.14em;font-weight:600}
   }
 
   // surface ripples: "food" pulses at the CTA, the odd drip, taps
-  // ---- BREAK pieces: fall through the air (above the card), splash into the pond, get eaten ----
+  // ---- LOOP pieces: fall through the air (above the card), splash into the pond, get eaten ----
   const fxc = document.createElement('canvas'), fctx = fxc.getContext('2d');
   fxc.setAttribute('aria-hidden', 'true');
   fxc.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;z-index:6;pointer-events:none';
